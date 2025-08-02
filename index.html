@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satisfaction Survey</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1 id="title">Satisfaction Survey</h1>
+    <p id="description">Your opinion is important for us, let us know how you felt during the event and help 
+        us to make it better!</p><br>
+        <form id="survey-form">
+        <fieldset>
+            <label id="name-label" for="name">Name:</label>
+            <input id="name" type="text" placeholder="Enter your name" required>
+
+            <label id="email-label" for="email">Email:</label>
+            <input id="email" type="email" placeholder="Enter your email" required>
+
+            <label id="number-label" for="number">Age (optional)</label>
+            <input id="number" type="number" min="10" max="100" placeholder="Age">
+        </fieldset>
+        <fieldset>
+            <label for="dropdown">What did you like most about the event?</label>
+            <select id="dropdown">
+                <option value="food">Food</option>
+                <option value="drink">Drink</option>
+            </select>
+        </fieldset>
+            <fieldset>
+                <legend>Would you recommend us?</legend>
+                <label><input type="radio" name="recommend" class="inline" value="yes"> Yes</label>
+                <label><input type="radio" name="recommend" class="inline" value="no"> No</label>
+            </fieldset>
+            <fieldset>
+                <legend>What are your interests? (Check all that apply)</legend>
+                <label><input type="checkbox" value="performance" class="inline"> Performance</label>
+                <label><input type="checkbox" value="features" class="inline"> Features</label>
+                <label><input type="checkbox" value="design" class="inline"> Design</label>
+            </fieldset>
+            <fieldset>
+            <label for="comments">Please leave your comments, they will help us to improve</label>
+            <textarea id="comments" placeholder="Enter your comments here..." rows="5" cols="24"></textarea>
+            </fieldset>
+            <button id="submit" type="submit">Submit</button>
+        </form>    
+</body>
+</html>           
+
+
+
